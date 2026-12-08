@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+body{margin:0;padding:25px 14px 36px;background:#f3f4f6;color:#17191e;font-family:Inter,Arial,sans-serif}
+.page{max-width:850px;margin:auto}
+.hero{text-align:center;margin:5px 0 23px}
+.hero h1{font-size:clamp(18px,3.6vw,30px);line-height:1.1;letter-spacing:-.4px;font-weight:900;color:#2878f6;margin:0}
+.hero p{font-size:9px;font-weight:800;margin:3px 0 0}
+.demo{width:min(100%,620px);min-height:125px;margin:0 auto 14px;padding:25px 16px 15px;position:relative;background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(30,35,50,.07);display:flex;align-items:center;justify-content:center;flex-direction:column}
+.demo h2{font-size:clamp(11px,2vw,15px);font-weight:800;margin:0 0 15px}
+.basic-pill{display:flex;width:min(100%,430px);height:44px;border:1px solid #e3e4e7;border-radius:999px;background:#fafafa;padding:3px;box-shadow:0 2px 6px rgba(0,0,0,.08),inset 0 1px 3px rgba(0,0,0,.04);overflow:hidden}
+.pill-item{font:600 10px Inter,Arial,sans-serif;letter-spacing:.1px;display:flex;align-items:center;justify-content:center;gap:5px;flex:1;min-width:0;border:0;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s,transform .2s}
+.basic-pill .pill-item{background:transparent;color:#656a70;border-right:1px solid #e2e3e5}
+.basic-pill .pill-item:last-child{border:0}
+.basic-pill .pill-item.active{background:#31aaa7;color:white;box-shadow:0 1px 4px rgba(35,150,148,.25)}
+.pill-icon{font-size:12px;line-height:1;font-weight:700}
+.selection{font-size:9px;color:#9297a0;margin:8px 0 0;min-height:10px}
+.premium-demo{min-height:132px}
+.premium-pill{display:flex;align-items:center;width:min(100%,430px);height:47px;padding:3px;border:1px solid #b9bdc2;border-radius:999px;background:linear-gradient(180deg,#e4e7ea 0%,#d8dbdf 50%,#e8eaed 100%);box-shadow:inset 0 3px 5px rgba(0,0,0,.12),inset 0 -2px 4px rgba(255,255,255,.85),0 2px 4px rgba(0,0,0,.1)}
+.premium-pill .pill-item{height:100%;background:transparent;color:#5e636b;border-right:1px solid rgba(160,165,172,.45);border-radius:999px;text-shadow:0 1px rgba(255,255,255,.7)}
+.premium-pill .pill-item:last-child{border:0}
+.premium-pill .pill-item.active{color:#1ca2a4;background:linear-gradient(180deg,#cbd1d8 0%,#e1e6ec 45%,#d2d7dd 100%);box-shadow:inset 5px 0 8px rgba(0,0,0,.12),inset -5px 0 8px rgba(255,255,255,.75),0 1px 2px rgba(0,0,0,.08)}
+.premium-pill .pill-item:hover:not(.active){color:#239c9e}
+.premium-pill .pill-icon{font-size:12px}
+footer{text-align:center;font-size:clamp(14px,2.6vw,21px);font-weight:900;color:#2878f6;margin:17px 0 0}
+.code-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:20px auto 0;max-width:850px}
+.code-window{min-width:0;background:#1e1e1e;color:#d4d4d4;border:1px solid #3b3b3b;overflow:hidden}
+.window-head{height:22px;display:flex;align-items:center;gap:5px;padding:0 8px;position:relative}
+.window-head i{width:8px;height:8px;border-radius:50%;background:#ff5f57}.window-head i:nth-child(2){background:#ffbd2e}.window-head i:nth-child(3){background:#28c840}
+.window-head b{position:absolute;left:50%;transform:translateX(-50%);font-size:8px;color:#aaa}
+.code-window pre{margin:0;padding:8px;font:7px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.code-window em{font-style:normal;color:#a9d5ff}
+.js-code{grid-column:1/-1}
+button:focus-visible{outline:3px solid #64b5f6;outline-offset:2px}
+@media(max-width:540px){body{padding:20px 9px}.demo{max-width:390px}.code-grid{grid-template-columns:1fr}.js-code{grid-column:auto}.code-window pre{font-size:8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

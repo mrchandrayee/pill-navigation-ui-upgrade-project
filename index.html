@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pill Navigation UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head><body><main class="page">
+<header class="hero"><h1>PILL NAVIGATION UI UPGRADE</h1><p>HTML | CSS | JS</p></header>
+<section class="demo basic-demo">
+<h2>BASIC PILL UI</h2>
+<nav class="basic-pill" aria-label="Basic navigation">
+<button class="pill-item active" data-tab="call" aria-pressed="true"><span class="pill-icon phone">⌕</span>CALL</button>
+<button class="pill-item" data-tab="list" aria-pressed="false"><span class="pill-icon list">☷</span>LIST</button>
+<button class="pill-item" data-tab="help" aria-pressed="false"><span class="pill-icon help">?</span>HELP</button>
+</nav><p class="selection basic-selection" aria-live="polite">Selected: CALL</p>
+</section>
+<section class="demo premium-demo">
+<h2>PREMIUM PILL UI</h2>
+<nav class="premium-pill" aria-label="Premium navigation">
+<button class="pill-item active" data-tab="call" aria-pressed="true"><span class="pill-icon">☎</span>CALL</button>
+<button class="pill-item" data-tab="list" aria-pressed="false"><span class="pill-icon">☷</span>LIST</button>
+<button class="pill-item" data-tab="help" aria-pressed="false"><span class="pill-icon">ⓘ</span>HELP</button>
+</nav><p class="selection premium-selection" aria-live="polite">Selected: CALL</p>
+</section>
+<footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+<section class="code-grid" aria-label="Source code samples">
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>HTML</b></div><pre><code>&lt;nav class="premium-pill"&gt;
+  &lt;button class="pill-item active"&gt;
+    &lt;span class="pill-icon"&gt;&lt;/span&gt;
+    CALL
+  &lt;/button&gt;
+  &lt;button class="pill-item"&gt;
+    &lt;span class="pill-icon"&gt;&lt;/span&gt;
+    LIST
+  &lt;/button&gt;
+  &lt;button class="pill-item"&gt;
+    &lt;span class="pill-icon"&gt;&lt;/span&gt;
+    HELP
+  &lt;/button&gt;
+&lt;/nav&gt;</code></pre></div>
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>CSS</b></div><pre><code><em>.premium-pill</em> {
+  display: flex;
+  border: 1px solid #b9bdc2;
+  border-radius: 999px;
+  background: linear-gradient(180deg,
+    #e4e7ea 0%, #d8dbdf 50%, #e8eaed 100%);
+  box-shadow:
+    inset 0 3px 5px rgba(0,0,0,.12),
+    inset 0 -2px 4px rgba(255,255,255,.85),
+    0 2px 4px rgba(0,0,0,.10);
+}
+<em>.premium-pill .pill-item.active</em> {
+  color: #1ca2a4;
+  background: linear-gradient(180deg,
+    #cbd1d8 0%, #e1e6ec 45%, #d2d7dd 100%);
+  box-shadow: inset 5px 0 8px rgba(0,0,0,.12),
+    inset -5px 0 8px rgba(255,255,255,.75);
+}</code></pre></div>
+<div class="code-window js-code"><div class="window-head"><i></i><i></i><i></i><b>JavaScript</b></div><pre><code>const items = document.querySelectorAll(".pill-item");
+items.forEach(item =&gt; {
+  item.addEventListener("click", () =&gt; {
+    items.forEach(el =&gt; el.classList.remove("active"));
+    item.classList.add("active");
+  });
+});</code></pre></div>
+</section>
+</main><script src="js/app.js"></script></body></html>
